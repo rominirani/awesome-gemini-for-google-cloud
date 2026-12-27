@@ -98,6 +98,7 @@
   - [Develop Gen AI Apps with Gemini and Streamlit](https://www.cloudskillsboost.google/paths/236/course_templates/978)
 * 📦+✏️ [Gemini courses on LinkedIn Learning](https://www.linkedin.com/learning/search?keywords=gemini)
 * 📦+✏️ [Gemini API by Google - Udacity](https://www.udacity.com/enrollment/cd13416)
+* 📦+✏️ [Gemini by Example](https://geminibyexample.com): Hands-on, annotated Python examples for the Google Gemini API (`google-genai` SDK).
 
 ## Videos (Google Channels)
 * 🎬 [Code live with Google Cloud](https://www.youtube.com/playlist?list=PLBgogxgQVM9s_KCKZtQDtMVru0IezbRBe)
